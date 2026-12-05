@@ -1,0 +1,21 @@
+{
+	"name": "星際任務清單",
+	"version": "1.0.0.0",
+	"description": "",
+	"id": "",
+	"unique-id": "3p626peb1qs",
+	"viewport-width": 854,
+	"viewport-height": 480,
+	"author": "",
+	"email": "",
+	"website": "",
+	"orientations": "landscape",
+	"c2version": "244",
+	"c3version": "r506.4",
+	"ife": true,
+	"used-plugins": [
+		"List",
+		"Sprite"
+	],
+	"used-behaviors": []
+}
